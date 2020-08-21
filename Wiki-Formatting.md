@@ -5,3 +5,8 @@ Line break <br>
 _Italics_ <br>
 [**Page title shown**](actualURLgoeshere)<br>
 
+<ins>Underline </ins>
+
+# Title 1
+## Title 2
+### Title 3
