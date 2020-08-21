@@ -3,6 +3,6 @@ Custom sidebar WIP <br>
 * [**All Articles**](https://github.com/ThatSlowTypingGuy/Colony-Fleet/wiki/All-Articles)<br>
 * [**Organisations**](https://github.com/ThatSlowTypingGuy/Colony-Fleet/wiki/Organisations)<br>
 * [**Locations**](https://github.com/ThatSlowTypingGuy/Colony-Fleet/wiki/Locations)<br>
-* [**Ships**](HomepageURL)<br>
+* [**Ships**](https://github.com/ThatSlowTypingGuy/Colony-Fleet/wiki/Ships)<br>
 * [**Technology**](HomepageURL)<br>
 * [**Wiki Formatting**](HomepageURL)<br>
