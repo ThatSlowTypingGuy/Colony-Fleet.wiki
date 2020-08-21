@@ -1,0 +1,1 @@
+Locations such as planets, asteroids and systems will go here.
