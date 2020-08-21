@@ -1,5 +1,5 @@
 Custom sidebar WIP <br>
-* [**Home**](HomepageURL)<br>
+* [**Home**](https://github.com/ThatSlowTypingGuy/Colony-Fleet/wiki)<br>
 * [**All Articles**](HomepageURL)<br>
 * [**Organisations**](HomepageURL)<br>
 * [**Locations**](HomepageURL)<br>
