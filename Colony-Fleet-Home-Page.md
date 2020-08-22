@@ -20,12 +20,3 @@ https://www.patreon.com/ForHouseandDominion
 Donations and financial support through Patreon will be used primarily to pay for art or other assets that I am commissioning for Colony Fleet. Should anyone wish for donations to be used for other purposes (H&D art for instance) I would be more than willing to entertain them. 
 
 My ultimate dream would be to eventually get a Colony Fleet or H&D video game made in some manner. My programming abilities being non-existent this would require collaboration with interested parties. 
-
-Custom sidebar WIP<br>
-Home<br>
-All Articles<br>
-Organisations<br>
-Locations<br>
-Ships<br>
-Technology<br>
-Formatting<br>
